@@ -1,0 +1,103 @@
+{
+  "users": [
+    {
+      "id": "u-1",
+      "name": "Mounesh",
+      "email": "mounesh@skillswap.dev",
+      "password": "password123",
+      "role": "user",
+      "bio": "Full-stack developer helping others grow in React and Node.js.",
+      "location": "Bengaluru, India",
+      "availability": "Weekends",
+      "rating": 4.9,
+      "skillsTeach": ["React", "Node.js", "MongoDB"],
+      "skillsLearn": ["AWS", "Python"],
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "u-2",
+      "name": "Priya",
+      "email": "priya@skillswap.dev",
+      "password": "password123",
+      "role": "user",
+      "bio": "Python and cloud enthusiast looking to teach and learn together.",
+      "location": "Hyderabad, India",
+      "availability": "Evenings",
+      "rating": 4.8,
+      "skillsTeach": ["Python", "AWS"],
+      "skillsLearn": ["React", "Node.js"],
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "u-3",
+      "name": "Rahul",
+      "email": "rahul@skillswap.dev",
+      "password": "password123",
+      "role": "user",
+      "bio": "UX designer and learner passionate about design systems.",
+      "location": "Pune, India",
+      "availability": "Weekdays",
+      "rating": 4.7,
+      "skillsTeach": ["UI/UX", "Design"],
+      "skillsLearn": ["React", "MongoDB"],
+      "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80"
+    }
+  ],
+  "matches": [
+    {
+      "id": "m-1",
+      "name": "Priya",
+      "profession": "Python Developer",
+      "teaches": ["Python", "AWS"],
+      "wants": ["React", "Node.js"],
+      "match": 97,
+      "rating": 4.9
+    },
+    {
+      "id": "m-2",
+      "name": "Rahul",
+      "profession": "UX Designer",
+      "teaches": ["UI/UX", "Design"],
+      "wants": ["MongoDB", "React"],
+      "match": 88,
+      "rating": 4.7
+    }
+  ],
+  "requests": [
+    {
+      "id": "r-1",
+      "sender": "Rahul",
+      "target": "Mounesh",
+      "skill": "React",
+      "status": "Pending"
+    },
+    {
+      "id": "r-2",
+      "sender": "Priya",
+      "target": "Mounesh",
+      "skill": "AWS",
+      "status": "Accepted"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "s-1",
+      "title": "React mentoring session",
+      "partner": "Priya",
+      "date": "2026-08-28",
+      "status": "Scheduled"
+    },
+    {
+      "id": "s-2",
+      "title": "AWS fundamentals review",
+      "partner": "Rahul",
+      "date": "2026-08-30",
+      "status": "Completed"
+    }
+  ],
+  "notifications": [
+    "Rahul wants to learn React from you.",
+    "Priya accepted your session request.",
+    "Your profile is 80% complete."
+  ]
+}
